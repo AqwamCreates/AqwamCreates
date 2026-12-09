@@ -49,7 +49,7 @@
 * [DataPredict](https://github.com/AqwamCreates/DataPredict)
 
   * A General Machine, Deep And Reinforcement Learning Library (For Roblox And Pure Lua).
-  * Over 150K views and 275 likes on Roblox's [DevForum](https://devforum.roblox.com/t/beta12-models-datapredict-or-mdll-machine-and-deep-learning-library-includes-optimizers-retrainable-models-and-more/2196446?u=myoriginsworkshop). Top 35 in terms of most viewed community resources.
+  * Over 150K views and 280 likes on Roblox's [DevForum](https://devforum.roblox.com/t/beta12-models-datapredict-or-mdll-machine-and-deep-learning-library-includes-optimizers-retrainable-models-and-more/2196446?u=myoriginsworkshop). Top 35 in terms of most viewed community resources.
   * Over 110 Models With 3+ Years Worth Of Development.
   * Used by university students and other people's personal projects.
   * Cited in others' research papers.
