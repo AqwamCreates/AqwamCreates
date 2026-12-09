@@ -46,6 +46,13 @@
 
 # My Best Repositories
 
+* [LoreReactor](https://github.com/AqwamCreates/LocreReactor)
+
+  * All-in-one personal AI presence app: Companion AI, Virtual Assistant AI, AI Roleplay App, AI Visual Novel App, Multi-Agent Orchestration and Time-Travelling Simulation
+  * Over 60+ tools: OS-level controls; running shells; controlling inputs and hardware; view front camera and screen; open web browsers; searches the web; time travel.
+  * Can use both local and cloud model APIs.
+  * Can use model strategies for model routing, budget control, censorship restriction and high quality inference.
+
 * [DataPredict](https://github.com/AqwamCreates/DataPredict)
 
   * A General Machine, Deep And Reinforcement Learning Library (For Roblox And Pure Lua).
